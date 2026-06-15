@@ -1,0 +1,6 @@
+{
+  "name": "Tes Kepribadian Mendalam",
+  "description": "Tes mandiri mendalam untuk mengungkap pola kognitif MBTI, Enneagram, Instinctual Stacking, Attitudinal Psyche, dan model kepribadian lainnya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
